@@ -39,6 +39,8 @@ PRIVATE BY DESIGN
 
 Open source: https://github.com/ogadassi/WatchLater
 
+Free, with no ads. If it saves you time, you can buy me a coffee: https://ko-fi.com/ogadassi
+
 Watch Later Manager is an independent project and is not affiliated with or endorsed by YouTube or Google.
 ```
 

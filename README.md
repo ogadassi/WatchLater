@@ -85,6 +85,12 @@ Bump the version in `manifest.json` before each upload; the store rejects a repe
 
 ---
 
+## Support
+
+Watch Later Manager is free and has no ads. If it saves you time, you can [buy me a coffee on Ko-fi](https://ko-fi.com/ogadassi). The same link is in the extension's toolbar popup.
+
+---
+
 ## License
 
 Distributed under the MIT License. See [LICENSE](LICENSE) for more information.

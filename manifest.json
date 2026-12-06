@@ -1,12 +1,16 @@
 {
   "manifest_version": 3,
   "name": "YouTube Watch Later Manager",
-  "version": "1.7",
+  "version": "1.8",
   "description": "1-click add & remove buttons on every YouTube video. Instantly manage your Watch Later queue without opening any menus.",
   "icons": {
     "16": "icon16.png",
     "48": "icon48.png",
     "128": "icon128.png"
+  },
+  "action": {
+    "default_title": "Watch Later Manager",
+    "default_popup": "popup.html"
   },
   "permissions": ["storage"],
   "content_scripts": [

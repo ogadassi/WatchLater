@@ -22,7 +22,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const ZIP_PATH = join(ROOT, 'WatchLaterExtension.zip');
-const ZIP_FILES = ['manifest.json', 'content.js', 'styles.css', 'icon16.png', 'icon48.png', 'icon128.png', 'LICENSE', 'README.md'];
+const ZIP_FILES = ['manifest.json', 'content.js', 'styles.css', 'popup.html', 'popup.css', 'popup.js', 'icon16.png', 'icon48.png', 'icon128.png', 'LICENSE', 'README.md'];
 const DEFAULT_EXTENSION_ID = 'cipblemimaiffjenjhnplnegbembhgmc';
 const SCOPE = 'https://www.googleapis.com/auth/chromewebstore';
 const API = 'https://chromewebstore.googleapis.com';
