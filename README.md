@@ -1,4 +1,4 @@
-# YouTube Watch Later Manager
+# Watch Later Manager for YouTube
 
 [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/cipblemimaiffjenjhnplnegbembhgmc?style=for-the-badge&logo=google-chrome&logoColor=white)](https://chromewebstore.google.com/detail/youtube-watch-later-manag/cipblemimaiffjenjhnplnegbembhgmc)
 [![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](LICENSE)
@@ -29,7 +29,7 @@ Track active tasks, completed features, and future plans in the structured statu
 
 ### From Chrome Web Store (Recommended)
 Install the extension directly with automatic updates:
-👉 **[Get YouTube Watch Later Manager on Chrome Web Store](https://chromewebstore.google.com/detail/youtube-watch-later-manag/cipblemimaiffjenjhnplnegbembhgmc)**
+👉 **[Get Watch Later Manager for YouTube on Chrome Web Store](https://chromewebstore.google.com/detail/youtube-watch-later-manag/cipblemimaiffjenjhnplnegbembhgmc)**
 
 ### Installing Locally (Development)
 If you want to run the developer build or contribute:

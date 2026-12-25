@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Chrome Web Store publishing for YouTube Watch Later Manager (Chrome Web Store API v2).
+// Chrome Web Store publishing for Watch Later Manager for YouTube (Chrome Web Store API v2).
 //
 // Usage (from the project folder):
 //   node scripts/cws.mjs status     show what is published / in review

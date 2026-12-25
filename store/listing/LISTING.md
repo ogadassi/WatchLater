@@ -5,11 +5,12 @@ Copy each block into the matching field in the developer dashboard
 
 ## Name (in manifest.json)
 
-Current: `YouTube Watch Later Manager`
+`Watch Later Manager for YouTube`
 
-Suggested: `Watch Later Manager for YouTube`
-Starting the name with someone else's brand is a common reason for store rejections and trademark complaints.
-"… for YouTube" describes what it works with instead. Changing it means editing `name` in manifest.json and shipping a new version.
+Decided 2026-12-25, from version 1.10. Until then the store shows `YouTube Watch Later Manager`.
+"… for YouTube" describes what it works with instead of opening with someone else's brand, a common reason for
+trademark complaints. YouTube's branding guidelines go further and ask apps to leave its name out of theirs
+altogether; if that ever becomes a problem, the fallback is plain `Watch Later Manager`.
 
 ## Summary (max 132 characters)
 
