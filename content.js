@@ -261,8 +261,17 @@ function initWatchLaterCache() {
   });
 }
 
+// User settings (set from the toolbar popup)
+let slideOnRemove = true;
+chrome.storage.sync.get({ slideOnRemove: true }, (settings) => {
+  slideOnRemove = settings.slideOnRemove !== false;
+});
+
 // Sync changes from other tabs in real-time
 chrome.storage.onChanged.addListener((changes, areaName) => {
+  if (areaName === 'sync' && changes.slideOnRemove) {
+    slideOnRemove = changes.slideOnRemove.newValue !== false;
+  }
   if (areaName === 'local' && changes.watchLaterIds) {
     watchLaterIds = new Set(changes.watchLaterIds.newValue || []);
     console.log(`[Watch Later Ext] Storage changed. Loaded ${watchLaterIds.size} video IDs.`);
@@ -484,23 +493,27 @@ function injectButtons() {
 
       const videoId = getVideoId(video);
 
-      // Optimistic: animate the row out immediately — feels instant
-      video.style.transition = 'opacity 0.18s ease, transform 0.18s ease';
-      video.style.opacity = '0';
-      video.style.transform = 'translateX(-12px)';
-      const removeTimer = setTimeout(() => video.remove(), 200);
+      // Optimistic: take the row out immediately — feels instant.
+      // Slides it out unless the user turned the animation off in the popup.
+      if (slideOnRemove) {
+        video.style.transition = 'opacity 0.18s ease, transform 0.18s ease';
+        video.style.opacity = '0';
+        video.style.transform = 'translateX(-12px)';
+        setTimeout(() => video.remove(), 200);
+      } else {
+        video.remove();
+      }
 
       if (videoId) {
         watchLaterIds.delete(videoId);
         saveWatchLaterIdsToStorage();
       }
 
-      // Fire API in background — if it fails, restore the row
+      // Fire API in background. The row stays removed either way (cancelling the
+      // removal mid-slide would leave an invisible, empty row behind).
       removeFromWatchLaterViaApi(videoId).then(success => {
         if (!success) {
           console.warn('[Watch Later Ext] API removal failed for trash btn, row will stay removed from local cache.');
-          // Row is already gone from DOM — just clear the timer to be safe
-          clearTimeout(removeTimer);
         }
       });
     });
